@@ -3573,5 +3573,56 @@
       "impressions": 103,
       "position": 21.3
     }
+  },
+  {
+    "date": "2026-11-28",
+    "metrics": {
+      "visitors": 9,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/actualites/la-fixation-du-loyer-renouvele-d-un-hotel-comment-s-applique-la-methode-hoteliere",
+        "count": 8
+      },
+      {
+        "label": "/",
+        "count": 1
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "www.linkedin.com",
+        "count": 4
+      },
+      {
+        "label": "(direct)",
+        "count": 3
+      },
+      {
+        "label": "com.linkedin.android",
+        "count": 2
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 7
+      },
+      {
+        "label": "Ivory Coast",
+        "count": 1
+      },
+      {
+        "label": "United States",
+        "count": 1
+      }
+    ],
+    "search": {
+      "date": "2026-11-26",
+      "clicks": 4,
+      "impressions": 115,
+      "position": 21.2
+    }
   }
 ]
