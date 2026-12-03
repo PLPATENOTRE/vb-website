@@ -3745,5 +3745,36 @@
       "impressions": 53,
       "position": 20.1
     }
+  },
+  {
+    "date": "2026-12-02",
+    "metrics": {
+      "visitors": 1,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/actualites/la-fixation-du-loyer-renouvele-d-un-hotel-comment-s-applique-la-methode-hoteliere",
+        "count": 1
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "com.linkedin.android",
+        "count": 1
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 1
+      }
+    ],
+    "search": {
+      "date": "2026-11-30",
+      "clicks": 1,
+      "impressions": 118,
+      "position": 22.8
+    }
   }
 ]
