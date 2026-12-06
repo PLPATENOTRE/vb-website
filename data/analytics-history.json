@@ -3874,5 +3874,44 @@
       "impressions": 79,
       "position": 19.4
     }
+  },
+  {
+    "date": "2026-12-05",
+    "metrics": {
+      "visitors": 2,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/baux-commerciaux-la-reunion",
+        "count": 1
+      },
+      {
+        "label": "/actualites/frais-agence-locataire-commercial-droit-de-preemption",
+        "count": 1
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "(direct)",
+        "count": 1
+      },
+      {
+        "label": "Google",
+        "count": 1
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 3
+      }
+    ],
+    "search": {
+      "date": "2026-12-03",
+      "clicks": 1,
+      "impressions": 72,
+      "position": 20.1
+    }
   }
 ]
