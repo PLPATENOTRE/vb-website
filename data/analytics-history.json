@@ -3913,5 +3913,36 @@
       "impressions": 72,
       "position": 20.1
     }
+  },
+  {
+    "date": "2026-12-06",
+    "metrics": {
+      "visitors": 1,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/actualites/refus-renouvellement-sans-indemnite-eviction",
+        "count": 1
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "Google",
+        "count": 1
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 3
+      }
+    ],
+    "search": {
+      "date": "2026-12-04",
+      "clicks": 3,
+      "impressions": 63,
+      "position": 20.8
+    }
   }
 ]
