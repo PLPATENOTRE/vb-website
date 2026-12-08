@@ -3944,5 +3944,40 @@
       "impressions": 63,
       "position": 20.8
     }
+  },
+  {
+    "date": "2026-12-07",
+    "metrics": {
+      "visitors": 2,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/",
+        "count": 2
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "(direct)",
+        "count": 1
+      },
+      {
+        "label": "Google",
+        "count": 1
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 2
+      }
+    ],
+    "search": {
+      "date": "2026-12-05",
+      "clicks": 2,
+      "impressions": 68,
+      "position": 36.4
+    }
   }
 ]
