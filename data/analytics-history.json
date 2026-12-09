@@ -3983,5 +3983,52 @@
       "impressions": 68,
       "position": 36.4
     }
+  },
+  {
+    "date": "2026-12-08",
+    "metrics": {
+      "visitors": 9,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/actualites/charges-exorbitantes-le-loyer-renouvele-doit-il-baisser-quand-le-locataire-paie-la-taxe-fonciere",
+        "count": 9
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "www.linkedin.com",
+        "count": 5
+      },
+      {
+        "label": "com.linkedin.android",
+        "count": 2
+      },
+      {
+        "label": "(direct)",
+        "count": 1
+      },
+      {
+        "label": "Google",
+        "count": 1
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 10
+      },
+      {
+        "label": "Mauritius",
+        "count": 1
+      }
+    ],
+    "search": {
+      "date": "2026-12-06",
+      "clicks": 1,
+      "impressions": 81,
+      "position": 23.1
+    }
   }
 ]
