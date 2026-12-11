@@ -4115,7 +4115,11 @@
     "topCountries": [
       {
         "label": "France",
-        "count": 6
+        "count": 9
+      },
+      {
+        "label": "Germany",
+        "count": 1
       },
       {
         "label": "Spain",
