@@ -4132,5 +4132,60 @@
       "impressions": 99,
       "position": 19.2
     }
+  },
+  {
+    "date": "2026-12-11",
+    "metrics": {
+      "visitors": 6,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/actualites",
+        "count": 4
+      },
+      {
+        "label": "/actualites/charges-exorbitantes-le-loyer-renouvele-doit-il-baisser-quand-le-locataire-paie-la-taxe-fonciere",
+        "count": 1
+      },
+      {
+        "label": "/actualites/plafond-loyer-3-5-revision-triennale",
+        "count": 1
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "Google",
+        "count": 2
+      },
+      {
+        "label": "www.linkedin.com",
+        "count": 2
+      },
+      {
+        "label": "(direct)",
+        "count": 1
+      },
+      {
+        "label": "com.linkedin.android",
+        "count": 1
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 5
+      },
+      {
+        "label": "Germany",
+        "count": 1
+      }
+    ],
+    "search": {
+      "date": "2026-12-09",
+      "clicks": 1,
+      "impressions": 85,
+      "position": 15.6
+    }
   }
 ]
