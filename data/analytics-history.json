@@ -4187,5 +4187,21 @@
       "impressions": 85,
       "position": 15.6
     }
+  },
+  {
+    "date": "2026-12-12",
+    "metrics": {
+      "visitors": 0,
+      "conversions": 0
+    },
+    "topPages": [],
+    "topReferrers": [],
+    "topCountries": [],
+    "search": {
+      "date": "2026-12-10",
+      "clicks": 4,
+      "impressions": 91,
+      "position": 26.6
+    }
   }
 ]
