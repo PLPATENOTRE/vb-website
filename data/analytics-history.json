@@ -4230,6 +4230,10 @@
     "topCountries": [
       {
         "label": "France",
+        "count": 3
+      },
+      {
+        "label": "United Kingdom",
         "count": 1
       }
     ],
