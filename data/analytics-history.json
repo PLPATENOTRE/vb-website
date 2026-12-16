@@ -4290,5 +4290,56 @@
       "impressions": 57,
       "position": 26.4
     }
+  },
+  {
+    "date": "2026-12-15",
+    "metrics": {
+      "visitors": 4,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/actualites/loi-simplification-bail-commercial",
+        "count": 1
+      },
+      {
+        "label": "/actualites/plafond-loyer-3-5-revision-triennale",
+        "count": 1
+      },
+      {
+        "label": "/actualites",
+        "count": 1
+      },
+      {
+        "label": "/",
+        "count": 1
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "(direct)",
+        "count": 2
+      },
+      {
+        "label": "Google",
+        "count": 1
+      },
+      {
+        "label": "www.linkedin.com",
+        "count": 1
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 4
+      }
+    ],
+    "search": {
+      "date": "2026-12-13",
+      "clicks": 1,
+      "impressions": 92,
+      "position": 34.7
+    }
   }
 ]
