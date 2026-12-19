@@ -4423,5 +4423,44 @@
       "impressions": 166,
       "position": 11.6
     }
+  },
+  {
+    "date": "2026-12-18",
+    "metrics": {
+      "visitors": 3,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/actualites/plafond-loyer-3-5-revision-triennale",
+        "count": 2
+      },
+      {
+        "label": "/actualites/loi-simplification-bail-commercial",
+        "count": 1
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "Google",
+        "count": 2
+      },
+      {
+        "label": "(direct)",
+        "count": 1
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 3
+      }
+    ],
+    "search": {
+      "date": "2026-12-16",
+      "clicks": 0,
+      "impressions": 34,
+      "position": 18.1
+    }
   }
 ]
