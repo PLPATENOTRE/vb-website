@@ -4500,6 +4500,10 @@
     "topCountries": [
       {
         "label": "France",
+        "count": 2
+      },
+      {
+        "label": "South Africa",
         "count": 1
       }
     ],
