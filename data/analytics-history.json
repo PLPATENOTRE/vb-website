@@ -4513,5 +4513,44 @@
       "impressions": 48,
       "position": 20.6
     }
+  },
+  {
+    "date": "2026-12-21",
+    "metrics": {
+      "visitors": 2,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/actualites/loi-simplification-bail-commercial",
+        "count": 1
+      },
+      {
+        "label": "/",
+        "count": 1
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "Google",
+        "count": 2
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 2
+      },
+      {
+        "label": "South Africa",
+        "count": 1
+      }
+    ],
+    "search": {
+      "date": "2026-12-19",
+      "clicks": 0,
+      "impressions": 30,
+      "position": 26.4
+    }
   }
 ]
