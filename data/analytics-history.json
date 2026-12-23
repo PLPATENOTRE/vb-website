@@ -4552,5 +4552,56 @@
       "impressions": 30,
       "position": 26.4
     }
+  },
+  {
+    "date": "2026-12-22",
+    "metrics": {
+      "visitors": 7,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/actualites/loi-simplification-bail-commercial",
+        "count": 3
+      },
+      {
+        "label": "/baux-commerciaux/vie-du-bail",
+        "count": 1
+      },
+      {
+        "label": "/actualites/revision-triennale-loyer-commercial",
+        "count": 1
+      },
+      {
+        "label": "/actualites/plafond-loyer-3-5-revision-triennale",
+        "count": 1
+      },
+      {
+        "label": "/",
+        "count": 1
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "(direct)",
+        "count": 3
+      },
+      {
+        "label": "Google",
+        "count": 3
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 8
+      }
+    ],
+    "search": {
+      "date": "2026-12-20",
+      "clicks": 1,
+      "impressions": 30,
+      "position": 31.1
+    }
   }
 ]
