@@ -4603,5 +4603,44 @@
       "impressions": 30,
       "position": 31.1
     }
+  },
+  {
+    "date": "2026-12-23",
+    "metrics": {
+      "visitors": 2,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/actualites/frais-agence-locataire-commercial-droit-de-preemption",
+        "count": 1
+      },
+      {
+        "label": "/",
+        "count": 1
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "(direct)",
+        "count": 1
+      },
+      {
+        "label": "Google",
+        "count": 1
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 2
+      }
+    ],
+    "search": {
+      "date": "2026-12-21",
+      "clicks": 2,
+      "impressions": 49,
+      "position": 24.3
+    }
   }
 ]
