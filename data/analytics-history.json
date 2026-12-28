@@ -4699,5 +4699,40 @@
       "impressions": 35,
       "position": 33.7
     }
+  },
+  {
+    "date": "2026-12-27",
+    "metrics": {
+      "visitors": 2,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/",
+        "count": 2
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "Google",
+        "count": 2
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 2
+      },
+      {
+        "label": "Mauritius",
+        "count": 1
+      }
+    ],
+    "search": {
+      "date": "2026-12-25",
+      "clicks": 0,
+      "impressions": 27,
+      "position": 33.6
+    }
   }
 ]
