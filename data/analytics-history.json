@@ -4734,5 +4734,44 @@
       "impressions": 27,
       "position": 33.6
     }
+  },
+  {
+    "date": "2026-12-28",
+    "metrics": {
+      "visitors": 2,
+      "conversions": 0
+    },
+    "topPages": [
+      {
+        "label": "/actualites/loi-simplification-bail-commercial",
+        "count": 1
+      },
+      {
+        "label": "/actualites/expertise-amiable-fixation-judiciaire-loyer",
+        "count": 1
+      }
+    ],
+    "topReferrers": [
+      {
+        "label": "(direct)",
+        "count": 1
+      },
+      {
+        "label": "Yahoo",
+        "count": 1
+      }
+    ],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 2
+      }
+    ],
+    "search": {
+      "date": "2026-12-26",
+      "clicks": 1,
+      "impressions": 32,
+      "position": 30.1
+    }
   }
 ]
