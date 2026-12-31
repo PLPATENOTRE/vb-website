@@ -4798,7 +4798,12 @@
     },
     "topPages": [],
     "topReferrers": [],
-    "topCountries": [],
+    "topCountries": [
+      {
+        "label": "France",
+        "count": 1
+      }
+    ],
     "search": {
       "date": "2026-12-28",
       "clicks": 0,
