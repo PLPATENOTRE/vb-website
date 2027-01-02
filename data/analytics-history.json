@@ -4841,5 +4841,21 @@
       "impressions": 42,
       "position": 23.5
     }
+  },
+  {
+    "date": "2027-01-01",
+    "metrics": {
+      "visitors": 0,
+      "conversions": 0
+    },
+    "topPages": [],
+    "topReferrers": [],
+    "topCountries": [],
+    "search": {
+      "date": "2026-12-30",
+      "clicks": 0,
+      "impressions": 36,
+      "position": 30.7
+    }
   }
 ]
